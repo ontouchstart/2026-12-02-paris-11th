@@ -1,6 +1,6 @@
 # How much do you know about 11th in Paris?
 
-![](IMG_6413-preview.JPG)
+![](Illustration-Baguette-Arrondissements-de-Paris-16_9-1024x576.JPEG)
 
 [Start thinking]
 
