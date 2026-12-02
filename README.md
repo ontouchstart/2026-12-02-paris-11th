@@ -83,6 +83,7 @@ Based on the shops and architecture in your photo, you are looking at **Rue de l
 Specifically, the building directly across from you houses:
 *   **City 7** (the mobile phone/electronics shop in the middle).
 *   **Rey** (the bakery/pastry shop on the right).
+([There is no City 7](city7))
 
 This is a quintessential example of the "authentic" 11th Arrondissement you were just asking about—a mix of local commerce, classic Parisian architecture, and a lived-in neighborhood feel. It’s a very popular area for residents and locals to grab a pastry or a coffee while running errands.
 
