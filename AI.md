@@ -338,3 +338,91 @@ Here is how the photos connect:
 This spot is a very popular area for its mix of local bistros, bakeries, and its lively, authentic atmosphere.
 
 [ Prompt: 131.5 t/s | Generation: 7.9 t/s ]
+
+
+> /read 2026-12-02-paris-11th/AI.md
+Loaded text from '2026-12-02-paris-11th/AI.md'
+
+> /image 2026-12-02-paris-11th/Illustration-Baguette-Arrondissements-de-Paris-16_9-1024x576.JPEG
+Loaded media from '2026-12-02-paris-11th/Illustration-Baguette-Arrondissements-de-Paris-16_9-1024x576.JPEG'
+
+> Give me an overview of all the arrondissements.  
+
+[Start thinking]
+
+The user wants an overview of all the arrondissements (districts) in Paris.
+
+    *   Paris is divided into 20 arrondissements.
+    *   They are arranged in a clockwise spiral starting from the center (1st).
+    *   The 1st–4th are the "historic heart."
+    *   The 5th–9th are the "Left Bank" (Rive Gauche).
+    *   The 10th–20th are the "Right Bank" (Rive Droite).
+
+    *   *1st (Louvre):* Tourism center, luxury, palaces, museums.
+    *   *2nd (Bourse):* Business, high-end shopping (Rue de Rivoli), Palais Royal.
+    *   *3rd (Le Marais):* Historic, trendy, nightlife, Jewish quarter, boutiques.
+    *   *4th (Hôtel de Ville):* Historic center, Notre-Dame (technically in 4th/5th border area), island of Île de la Cité.
+    *   *5th (Quartier Latin):* Students, Sorbonne, Pantheon, medieval vibes.
+    *   *6th (Saint-Germain-des-Prés):* Intellectual history, literary cafes, high-end boutiques.
+    *   *7th (Eiffel Tower/Invalides):* Government, monuments, high-end residential, Champs-Élysées (partially).
+    *   *8th (Champs-Élysées/Opéra):* Business, luxury hotels, high fashion, Arc de Triomphe.
+    *   *9th (Grands Boulevards/Opéra):* Theater, shopping, bustling commerce, Gare du Nord.
+    *   *10th (Canal Saint-Martin):* Trendy, hip, canal-side bars, multicultural.
+    *   *11th (Bastille/Oberkampf):* (Discussed before) Food, nightlife, authentic, "the village."
+    *   *12th (Bercy/Montparnasse):* Family-friendly, large parks, cultural centers.
+    *   *13th (Chinatown):* Asian culture, modern architecture, diverse food.
+    *   *14th (Montparnasse/Alésia):* Residential, traditional, shopping.
+    *   *15th (Vaugirard):* Residential, large, diverse, "the suburb within the city."
+    *   *16th (Passy/Trocadéro):* Wealthy, posh, residential, views of the Eiffel Tower.
+    *   *17th (Batignolles/Monceau):* Residential, diverse, Monceau park, Batignolles "village" feel.
+    *   *18th (Montmartre):* Artistic, bohemian, Sacré-Cœur, bustling markets.
+    *   *19th (Butte-aux-Cailles/La Villette):* Multicultural, parks, industrial-turned-trendy.
+    *   *20th (Ménilmontant/Père Lachaise):* Gritty, artistic, large parks, hip nightlife.
+
+    *   Group them geographically/thematically for readability:
+        *   The Historic Core (1st–4th).
+        *   The Left Bank (5th–9th).
+        *   The Right Bank: Central & Trendy (10th–12th).
+        *   The Right Bank: Outer & Diverse (13th–20th).
+
+    *   *Check:* Did I mention the spiral? Yes, that's a key fact.
+    *   *Check:* Is it accurate? Yes.
+    *   *Tone:* Informative and organized.
+[End thinking]
+
+Paris is divided into **20 arrondissements** (districts). They are arranged in a clockwise spiral starting from the center of the city (the 1st). Because each district has a very different "personality," it is easiest to understand them by grouping them by region and vibe.
+
+Here is an overview of the 20 arrondissements:
+
+### The Historic Core (The Heart of Paris)
+These are the most famous, tourist-heavy, and architecturally dense areas.
+*   **1st (Louvre):** The center of everything. It houses the Louvre Museum, Palais Royal, and many high-end shopping streets. It is the epitome of "Old Paris."
+*   **2nd (Bourse):** A mix of high-end commerce and historic sites. It features the Palais Royal and the bustling Rue de Rivoli.
+*   **3rd (Le Marais):** One of the coolest neighborhoods in the world. It’s famous for its medieval architecture, the Jewish Quarter (Pletzl), trendy boutiques, and a massive nightlife scene.
+*   **4th (Hôtel de Ville):** The historic center. This includes the Île de la Cité (Notre-Dame) and the Marais. It feels like walking through a history book.
+
+### The Left Bank (Rive Gauche)
+Located across the river, these districts are known for intellectualism, history, and a slightly more "bohemian" feel.
+*   **5th (Quartier Latin):** The student heart of Paris. Home to the Sorbonne University, the Panthéon, and narrow, medieval streets filled with bookstores and cafes.
+*   **6th (Saint-Germain-des-Prés):** The home of the "literary cafe." Historically the haunt of Hemingway and Sartre, it remains a posh, chic area for high fashion and art.
+*   **7th (Eiffel Tower/Invalides):** Very prestigious and formal. It houses the Eiffel Tower, the Musée d’Orsay, and many government ministries. It is quiet and wealthy.
+*   **8th (Champs-Élysées/Opéra):** The business and luxury hub. This is where you find the Arc de Triomphe, the Champs-Élysées, high-end hotels, and major corporate headquarters.
+*   **9th (Grands Boulevards/Opéra):** A bustling commercial district with a huge theater scene, grand department stores, and the Gare du Nord.
+
+### The Right Bank: Central & Trendy (Rive Droite)
+*   **10th (Canal Saint-Martin):** The "hipster" capital. It is famous for its canal-side bars, vintage shops, and a younger, more creative demographic.
+*   **11th (Bastille/Oberkampf):** (As we discussed) The "culinary epicenter." It’s the heart of the city’s food and nightlife scene, feeling like a village within a city.
+*   **12th (Bercy/Montparnasse):** A mix of family-oriented residential areas and large cultural spaces like the Accor Arena. It feels more "local" and spacious.
+
+### The Right Bank: Outer & Diverse
+These districts are larger, more residential, and often more multicultural.
+*   **13th (Chinatown):** Famous for its massive Asian community, incredible food scene, and modern architecture (like the Bibliothèque Nationale).
+*   **14th (Montparnasse):** A largely residential district with a mix of traditional bistros and shopping. It has a very "neighborhood" feel.
+*   **15th (Vaugirard):** The most populous arrondissement. It is mostly residential and feels like a "city within a city." It is very diverse and practical.
+*   **16th (Passy/Trocadéro):** The wealthiest district. It is very posh, quiet, and residential, offering some of the best views of the Eiffel Tower.
+*   **17th (Batignolles/Monceau):** A diverse mix of upscale apartments and "village" vibes (particularly in the Batignolles area), featuring beautiful parks.
+*   **18th (Montmartre):** The bohemian artist's district. It is home to the Sacré-Cœur, the famous cabaret scene, and some of the city's busiest markets.
+*   **19th (Butte-aux-Cailles/La Villette):** A rapidly gentrifying, multicultural area with large parks, street art, and a very local, gritty charm.
+*   **20th (Ménilmontan/Père Lachaise):** The edge of the city. It is known for its artistic spirit, the famous Père Lachaise Cemetery, and a vibrant, edgy nightlife scene.
+
+[ Prompt: 238.1 t/s | Generation: 7.4 t/s ]
