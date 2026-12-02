@@ -87,8 +87,6 @@ Specifically, the building directly across from you houses:
 
 This is a quintessential example of the "authentic" 11th Arrondissement you were just asking about—a mix of local commerce, classic Parisian architecture, and a lived-in neighborhood feel. It’s a very popular area for residents and locals to grab a pastry or a coffee while running errands.
 
-[ Prompt: 137.9 t/s | Generation: 7.1 t/s ]
-
 ![](IMG_6413-preview.JPG)
 
 > Now you have the street view. Where is it?              
